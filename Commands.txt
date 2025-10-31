@@ -1,0 +1,57 @@
+# Task 8: Working with VPNs (Windscribe Chrome Extension)
+# Author: Aritra Adak
+# Description: Commands and steps used to complete and upload the Windscribe VPN task
+
+------------------------------------------------------------
+# 🧰 Windscribe Chrome Extension - Setup Steps
+------------------------------------------------------------
+1. Install Windscribe Chrome extension:
+   - Visit: https://chrome.google.com/webstore
+   - Search "Windscribe" and click "Add to Chrome" → "Add extension"
+
+2. Create a Windscribe account (if not already):
+   - Visit https://windscribe.com
+   - Sign up (email + password). Free plan has 10GB/mo (verify via email if required).
+
+3. Login to the Chrome extension:
+   - Click the Windscribe icon in Chrome toolbar -> Sign in with your account credentials.
+
+4. Connect to a server:
+   - Choose a free location and press **Connect**.
+   - Wait for status to show **Connected**.
+
+5. Verify IP address change:
+   - Before connecting: visit https://windscribe.com/what-is-my-ip and note IP & location.
+   - After connecting: visit https://windscribe.com/what-is-my-ip and confirm the IP and location changed.
+   - Save screenshots:
+     - `screenshots/windscribe_connected.png`
+     - `screenshots/ip_before.png`
+     - `screenshots/ip_after.png`
+     - `screenshots/ip_disconnected.png`
+
+6. Disconnect:
+   - Click Windscribe icon -> Disconnect.
+   - Verify original IP is back (optional screenshot `screenshots/ip_disconnected.png`).
+
+------------------------------------------------------------
+# 💻 GitHub Commands
+------------------------------------------------------------
+# Initialize a new git repository (run inside your Task8-VPN folder)
+git init
+
+# Add all files (README, vpn_report, commands.txt, screenshots)
+git add .
+
+# Commit with a message
+git commit -m "Add Windscribe Chrome extension VPN task: README, report, screenshots"
+
+# Rename branch to main (optional)
+git branch -M main
+
+# Connect local repo to GitHub
+git remote add origin https://github.com/AD069-ReZero/Task8-VPN.git
+
+# Push to GitHub
+git push -u origin main
+
+-------------------------------------------------------------
